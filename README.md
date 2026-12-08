@@ -76,6 +76,12 @@ med `setFocus` og `setError(..., { shouldFocus: true })`.
 
 ## Lokal Utvikling
 
+Bruk pnpm 12.26.0, samme versjon som i CI. Registeradressene ligger i `pnpm-workspace.yaml`.
+Pakkene under `@navikt` hentes fra GitHub Packages. Logg inn lokalt med
+`pnpm login --registry=https://npm.pkg.github.com --scope=@navikt`, eller legg tokeninnstillingen i
+brukerens `~/.npmrc`. Ikke legg tokeninnstillinger i prosjektet eller i `pnpm-workspace.yaml`.
+I CI håndterer `actions/setup-node` autentiseringen med `NODE_AUTH_TOKEN`.
+
 Denne appen er bygget med vite i library mode: https://vite.dev/guide/build.html#library-mode
 Koden til komponenten ligger i `src/lib` og demo appen ligger i `src/`.
 Når an utvikler lokalt kjører man mot produksjonskoden av komponenten.

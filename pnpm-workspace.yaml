@@ -1,3 +1,9 @@
+registry: https://registry.npmjs.org/
+registries:
+  https://npm.pkg.github.com:
+    scopes:
+      - '@navikt'
+
 allowBuilds:
   '@swc/core': true
   esbuild: true
